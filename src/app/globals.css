@@ -1,0 +1,300 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  *, *::before, *::after {
+    border-color: var(--border);
+  }
+}
+
+:root {
+  --background: #FCFAF8;
+  --foreground: #1A1615;
+  --card: #FFFFFF;
+  --card-foreground: #1A1615;
+  --popover: #FFFFFF;
+  --popover-foreground: #1A1615;
+  --primary: #F15A38;
+  --primary-foreground: #FFFFFF;
+  --cobalt: #2563EB;
+  --cobalt-foreground: #FFFFFF;
+  --navy: #0B1F3A;
+  --gold: #D4AF37;
+  --secondary: #5C524E;
+  --secondary-foreground: #FFFFFF;
+  --muted: #F5EFEB;
+  --muted-foreground: #786B65;
+  --muted-fg-2: #A39690;
+  --accent: #FCEBE6;
+  --accent-foreground: #DE4826;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #E8E0DA;
+  --input: #D9CEC7;
+  --ring: #F15A38;
+  --radius: 0.5rem;
+  --chart-1: #D4AF37;
+  --chart-2: #1E4E79;
+  --chart-3: #10B981;
+  --chart-4: #8B5CF6;
+  --chart-5: #F59E0B;
+  --chart-6: #DC2626;
+}
+
+.dark {
+  --background: #12100F;
+  --foreground: #F5EFEB;
+  --card: #1C1816;
+  --card-foreground: #F5EFEB;
+  --popover: #1C1816;
+  --popover-foreground: #F5EFEB;
+  --primary: #F15A38;
+  --primary-foreground: #FFFFFF;
+  --cobalt: #3B82F6;
+  --cobalt-foreground: #FFFFFF;
+  --navy: #0F294A;
+  --gold: #D4AF37;
+  --secondary: #968882;
+  --secondary-foreground: #FFFFFF;
+  --muted: #27211E;
+  --muted-foreground: #A39690;
+  --muted-fg-2: #786B65;
+  --accent: #351C16;
+  --accent-foreground: #FF7D5E;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #2B2421;
+  --input: #3D3531;
+  --ring: #F15A38;
+}
+
+/* Scoped EFMS Trust Navy & Gold Theme */
+.theme-efms {
+  --background: #f7f9fc;
+  --foreground: #1a1a1a;
+  --card: #ffffff;
+  --card-foreground: #1a1a1a;
+  --popover: #ffffff;
+  --popover-foreground: #1a1a1a;
+  --primary: #0b1f3a;
+  --primary-foreground: #ffffff;
+  --secondary: #1e4e79;
+  --secondary-foreground: #ffffff;
+  --muted: #eef1f6;
+  --muted-foreground: #6b7280;
+  --accent: #eef1f6;
+  --accent-foreground: #0b1f3a;
+  --border: #e2e5eb;
+  --input: #e2e5eb;
+  --ring: #d4af37;
+  --navy: #0b1f3a;
+  --gold: #d4af37;
+}
+
+.dark .theme-efms {
+  --background: #0b1f3a;
+  --foreground: #f7f9fc;
+  --card: #142b4a;
+  --card-foreground: #f7f9fc;
+  --popover: #142b4a;
+  --popover-foreground: #f7f9fc;
+  --primary: #d4af37;
+  --primary-foreground: #0b1f3a;
+  --secondary: #1e4e79;
+  --secondary-foreground: #f7f9fc;
+  --muted: #1a2f4e;
+  --muted-foreground: #94a3b8;
+  --accent: #1a2f4e;
+  --accent-foreground: #d4af37;
+  --border: #1e3a5f;
+  --input: #1e3a5f;
+  --ring: #d4af37;
+}
+
+/* Scoped Nikisat Editorial Theme */
+.theme-nikisat {
+  --nk-base: #ffffff;
+  --nk-surface: #fafafa;
+  --nk-elevated: #f5f5f5;
+  --nk-border: #e5e5e5;
+  --nk-ink: #000000;
+  --nk-ink-secondary: #525252;
+  --nk-ink-tertiary: #a3a3a3;
+  --nk-accent: #d97706;
+  background-color: var(--nk-base);
+  color: var(--nk-ink);
+}
+
+.dark .theme-nikisat {
+  --nk-base: #000000;
+  --nk-surface: #050505;
+  --nk-elevated: #0a0a0a;
+  --nk-border: #1f1f1f;
+  --nk-ink: #ffffff;
+  --nk-ink-secondary: #a3a3a3;
+  --nk-ink-tertiary: #525252;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-cobalt: var(--cobalt);
+  --color-cobalt-foreground: var(--cobalt-foreground);
+  --color-navy: var(--navy);
+  --color-gold: var(--gold);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted-fg-2: var(--muted-fg-2);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-chart-6: var(--chart-6);
+  --radius: var(--radius);
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.card-shadow {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.dark .card-shadow {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+}
+
+.icon-bg {
+  background: color-mix(in srgb, var(--primary) 10%, transparent);
+}
+
+.gold-icon-bg {
+  background-color: rgba(212, 175, 55, 0.12);
+}
+
+.dark .gold-icon-bg {
+  background-color: rgba(212, 175, 55, 0.10);
+}
+
+.table-header-bg {
+  background: color-mix(in srgb, var(--muted) 65%, transparent);
+}
+
+.table-row-hover:hover {
+  background: color-mix(in srgb, var(--muted) 38%, transparent);
+}
+
+.gold-accent {
+  position: relative;
+}
+
+.gold-accent::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 1.5rem;
+  right: 1.5rem;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(212, 175, 55, 0.65), rgba(212, 175, 55, 0.25), transparent);
+  border-radius: 0 0 1px 1px;
+  pointer-events: none;
+}
+
+/* EFMS Cruip gradient border card + noise overlay */
+.cruip-card {
+  position: relative;
+  border-radius: 1rem;
+  background:
+    linear-gradient(var(--card), var(--card)) padding-box,
+    linear-gradient(135deg, var(--border), rgba(212, 175, 55, 0.28), var(--border)) border-box;
+  border: 1px solid transparent;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cruip-card:hover {
+  transform: translateY(-2px);
+}
+
+.cruip-noise {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  opacity: 0.025;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 128px 128px;
+}
+
+.font-ethiopic {
+  font-family: var(--font-ethiopic), "Noto Sans Ethiopic", "Nyala", "Abyssinica SIL", "Ebrima", sans-serif;
+}
+
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-slide-up {
+  animation: fadeSlideUp 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Nikisat editorial animations */
+@keyframes nk-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes nk-slide-left {
+  from { opacity: 0; transform: translateX(-48px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes nk-slide-right {
+  from { opacity: 0; transform: translateX(48px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes nk-float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-nk-fade-in { animation: nk-fade-in 0.6s ease-out both; }
+.animate-nk-slide-left { animation: nk-slide-left 0.7s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.animate-nk-slide-right { animation: nk-slide-right 0.7s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.float-1 { animation: nk-float 5s ease-in-out infinite; }
+.float-2 { animation: nk-float 6.5s ease-in-out 0.6s infinite; }
+.float-3 { animation: nk-float 7s ease-in-out 1.2s infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-slide-up,
+  .animate-nk-fade-in,
+  .animate-nk-slide-left,
+  .animate-nk-slide-right,
+  .float-1,
+  .float-2,
+  .float-3 {
+    animation: none !important;
+  }
+}
