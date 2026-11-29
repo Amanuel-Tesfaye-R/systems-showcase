@@ -1,20 +1,30 @@
 # Enterprise Systems Ledger — Amanuel Tesfaye
 
-Interactive architecture showcase and workflow sandboxes for five private production platforms built with Next.js, TypeScript, Tailwind CSS v4, and PostgreSQL:
+Interactive architecture showcase and production workflow sandboxes for five enterprise platforms engineered by **Amanuel Tesfaye**.
 
-- **SYS-01 — Igabia (E-Gebeya ERP):** Multi-vendor marketplace operations, Telegram intake, Telebirr/CBE prepayment verification, and SLA dispatch queues.
-- **SYS-02 — Trust Tech EFMS:** Request-first corporate expenditure governance with a 6-stage approval state machine and department budget caps.
-- **SYS-03 — Bakery Production ERP:** Touch-first kitchen batch scaling, wholesale van route dispatch, driver cash tallies, and Asrat savings ledger.
-- **SYS-04 — Nikisat Brand Management:** Editorial lookbook storefront paired with drop, tag, stock, and unit-margin controls.
-- **SYS-05 — Fafresh Cultural Kitchen:** 6-language QR dining menu (`EN`, `አማርኛ`, `OR`, `ትግርኛ`, `中文`, `AR`) with half/full pricing, nutrition macros, and real-time availability switches.
+🌐 **Live Deployment:** [https://systems-showcase.vercel.app](https://systems-showcase.vercel.app)
 
-> **Confidentiality Boundary:** All production source code, client databases, and credentials remain strictly private. Every interactive view in this repository runs purely on synthetic demo data.
+---
 
-## Local Development
+## 🏛️ Featured Production Systems
 
-```bash
-npm install
-npm run dev
-```
+- **SYS-01 — Igabia (E-Gebeya ERP):** Omnichannel multi-vendor marketplace operations engine unifying web storefront orders, automated Telegram funnel intake, Telebirr/CBE prepayment verification, fraud flagging, and delivery rider dispatch.
+- **SYS-02 — Trust Tech EFMS:** Request-first corporate financial expenditure governance with a 6-stage approval state machine, immutable audit trails, and departmental budget caps.
+- **SYS-03 — Bakery Production ERP:** Commercial bread batch scheduling, touchscreen kitchen timers, wholesale delivery route dispatch, driver accounts receivable, and traditional Ethiopian *Asrat* savings ledgers.
+- **SYS-04 — Nikisat Brand Management:** Editorial lookbook storefront paired with inventory drop tracking, seasonal catalog tags, stock level meters, and unit-margin controls.
+- **SYS-05 — Fafresh Cultural Kitchen:** 6-language QR dining menu (`EN`, `አማርኛ`, `OR`, `ትግርኛ`, `中文`, `AR`) with half/full portion pricing, nutrition macros, and real-time kitchen availability switches.
 
-Open `http://localhost:3000`.
+---
+
+## 🔒 Confidentiality & Production Scope Boundary
+
+> **Important Notice:**  
+> This repository is a **demonstration showcase** built purely to illustrate frontend workflows, user experience patterns, and operational state machines using synthetic demo data.
+>
+> The **actual production platforms** powering these operations are far larger, deeper, and vastly more complex:
+> - Spanning **70+ production views** and complex distributed backend architectures.
+> - Processing live transactions over Ethiopian banking rails (Telebirr, Commercial Bank of Ethiopia).
+> - Backed by dozens of live database schemas, Row-Level Security (RLS) policies, and automated audit trails.
+> - Driving real fleet dispatch algorithms, SMS/Telegram webhook funnels, and hardware kitchen terminals.
+>
+> Due to strict commercial non-disclosure agreements (NDAs) and proprietary IP protections, all underlying production source code, client records, and live database credentials remain **strictly private and confidential**.
